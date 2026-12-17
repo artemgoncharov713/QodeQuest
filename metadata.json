@@ -1,0 +1,6 @@
+{
+  "name": "CODEQUEST",
+  "description": "Браузерная игровая платформа для обучения программированию через интерактивные приключения с роботом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
